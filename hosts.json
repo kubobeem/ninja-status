@@ -1,1 +1,1 @@
-{"updated": 1796637495, "updated_jst": "2026-12-07 18:58:15 JST", "hosts": {"altare": {"ssh": false, "tunnel": null, "rustxng": null, "ms": 10340}, "cue": {"ssh": true, "tunnel": true, "rustxng": true, "ms": 3177}}}
+{"updated": 1796637793, "updated_jst": "2026-12-07 19:03:13 JST", "hosts": {"altare": {"ssh": false, "tunnel": null, "rustxng": null, "ms": 10208}, "cue": {"ssh": true, "tunnel": true, "rustxng": true, "ms": 3617}}}
